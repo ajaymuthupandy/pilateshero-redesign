@@ -1,0 +1,25 @@
+{
+  "site": "pilateshero",
+  "originalUrl": "https://www.pilateshero.id",
+  "originalDomain": "pilateshero.id",
+  "siteType": "single-page",
+  "industry": "pilates-studio",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Comfortaa", "allowed": ["Comfortaa"], "maxFamilies": 1 },
+  "colours": { "brand": ["#292522", "#D8C4A3"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": true, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "#12 Organic Modernism", "supporting": [], "layout": ["#62 Asymmetric Grid Design"], "interaction": ["#16 3D / Spatial UI"] },
+  "notes": ["One-page redesign", "Original Svelte app imagery and content reused", "Comfortaa matches the rounded geometric logo"]
+}

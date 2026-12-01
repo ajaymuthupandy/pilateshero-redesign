@@ -1,0 +1,18 @@
+{
+  "site": "pilateshero",
+  "industry": "pilates-studio",
+  "style": {
+    "primary": "#12 Organic Modernism",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid Design"],
+    "interaction": ["#16 3D / Spatial UI"]
+  },
+  "fonts": ["Comfortaa"],
+  "palette": ["#292522", "#D8C4A3", "#F4F0E8"],
+  "hero": "full-bleed cinematic triptych with oversized staggered typography, layered perspective tilt and scroll-scrubbed panel movement",
+  "sections": ["split hero", "interactive class explorer", "filterable schedule board", "portrait and instructor profile switcher", "map and hours split", "compact footer"],
+  "motifs": ["reformer wheel rings", "rounded geometric wordmark"],
+  "components": ["ClassExplorer", "InstructorSwitcher", "PerspectiveImage", "ScheduleFilter", "FooterHeight"],
+  "header": "sticky, original logo left, balanced anchor navigation",
+  "footer": "compact wordmark, navigation and contact on charcoal"
+}

@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.vercel/
+qa/
+qa-live/
+audit/
+assets-original/
+.env*
+*.log
+.DS_Store

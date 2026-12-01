@@ -1,0 +1,136 @@
+export const WHATSAPP = "https://wa.me/6282124977886";
+
+export const navItems = [
+  { label: "Home", href: "#home" },
+  { label: "Classes", href: "#classes" },
+  { label: "Schedule", href: "#schedule" },
+  { label: "Instructors", href: "#instructors" },
+  { label: "Visit", href: "#visit" },
+];
+
+export const classes = [
+  {
+    key: "trial",
+    name: "Trial Group",
+    fullName: "Trial Group Class",
+    price: "220k",
+    unit: "for 2 classes",
+    description: "A one-time introduction to Reformer or Chair Pilates. Book your trial directly through WhatsApp.",
+    details: ["Reformer or Chair", "Beginner friendly", "One-time offer"],
+    position: "18% center",
+  },
+  {
+    key: "group",
+    name: "Group",
+    fullName: "Group Reformer & Chair",
+    price: "100k",
+    unit: "per person",
+    description: "Small-group training for every level. Choose single visits or multiple sessions for a better rate.",
+    details: ["Up to 7 people", "All levels", "Reformer & Chair"],
+    position: "84% center",
+  },
+  {
+    key: "duo",
+    name: "Private Duo",
+    fullName: "Private Duo Class",
+    price: "400k",
+    unit: "per person",
+    description: "Train with a friend, partner or family member with personal guidance from your instructor.",
+    details: ["Two people", "Personal guidance", "Flexible scheduling"],
+    position: "16% center",
+  },
+  {
+    key: "solo",
+    name: "Private Solo",
+    fullName: "Private Solo Class",
+    price: "350k",
+    unit: "per person",
+    description: "One-on-one programming tailored to your body, using the studio’s full range of equipment.",
+    details: ["One-on-one", "Tailored program", "Full equipment"],
+    position: "50% center",
+  },
+  {
+    key: "hot",
+    name: "Hot Classes",
+    fullName: "Hot Mat & Barre",
+    price: "85k",
+    unit: "per person",
+    description: "Dynamic strength, balance and flexibility training in a heated studio. Choose Signature or Loaded.",
+    details: ["First in Jogja", "Signature: balanced", "Loaded: high intensity"],
+    position: "52% center",
+  },
+  {
+    key: "mat",
+    name: "Mat & Barre",
+    fullName: "Regular Mat & Barre",
+    price: "75k",
+    unit: "per person",
+    description: "Build core strength and control with Mat Pilates, or enjoy ballet-inspired movement with Barre.",
+    details: ["Core & stability", "Ballet-inspired", "All levels"],
+    position: "50% center",
+  },
+  {
+    key: "happy",
+    name: "Happy Hour",
+    fullName: "Happy Hour Promo",
+    price: "105k",
+    unit: "per person",
+    description: "Weekday Reformer and Chair sessions at 10.45, 13.00 or 14.15.",
+    details: ["Weekdays", "Reformer or Chair", "Selected midday times"],
+    position: "82% center",
+  },
+];
+
+export const schedule = [
+  { time: "8:15", duration: "60 min", type: "Reformer", title: "Epic Mode", level: "All level", instructor: "Anjli" },
+  { time: "10:45", duration: "45 min", type: "Hot", title: "Hot Mat — Signature", level: "All level", instructor: "Anjli" },
+  { time: "14:15", duration: "60 min", type: "Reformer", title: "Happy Hour — Epic Mode", level: "All level", instructor: "Nanda" },
+  { time: "16:45", duration: "45 min", type: "Hot", title: "Hot Mat — Loaded", level: "All level", instructor: "Kayla" },
+  { time: "18:00", duration: "60 min", type: "Reformer", title: "The Hero’s Reset", level: "All level", instructor: "Ary" },
+  { time: "19:15", duration: "60 min", type: "Reformer", title: "Epic Mode", level: "Intermediate", instructor: "Ary" },
+];
+
+export const instructors = [
+  {
+    id: "7696a54e-ddde-48fd-81d9-9c1605a6354a",
+    name: "Muthia",
+    fullName: "Muthia",
+    focus: "Pilates Academy International trained across Mat, Reformer, Cadillac and Barrel.",
+    qualifications: ["PAI All Population trained", "Corrective exercise for scoliosis", "Barre and Belles trained"],
+  },
+  {
+    id: "21d5fd78-4541-4a52-a5b9-307f1e8351ff",
+    name: "Ary",
+    fullName: "Yakobus Ary",
+    focus: "Akademi Pilates Indonesia trained with additional Pilates Hero internal standardisation.",
+    qualifications: ["Reformer & Chair trained", "Cadillac & Barrel trained", "Spine Corrector trained"],
+  },
+  {
+    id: "bac5dd5b-9c80-412a-94d5-dc5817ea9e3f",
+    name: "Anjli",
+    fullName: "Anjli Hanifa",
+    focus: "A movement background spanning Pilates, Barre, dance and cheerleading.",
+    qualifications: ["Kaizen Mat & Reformer trained", "Barre Intensity comprehensive", "Pilates Hero standardised"],
+  },
+  {
+    id: "c1970590-ff1b-4efd-a657-d472c3a2711a",
+    name: "Nanda",
+    fullName: "Aulia Nanda",
+    focus: "Pilates instruction with specialised workshops in scoliosis and pre/post-natal movement.",
+    qualifications: ["Kaizen Mat & Reformer trained", "Scoliosis workshop", "Pre/post-natal workshop"],
+  },
+  {
+    id: "b2291e5a-aade-48da-a639-69eff4b9ba7c",
+    name: "Dinda",
+    fullName: "Adinda Hasna",
+    focus: "Mat, Reformer and Cadillac training with Pilates Hero internal standardisation.",
+    qualifications: ["Elina Pilates Mat trained", "Japan Conditioning Academy", "Reformer & Cadillac trained"],
+  },
+  {
+    id: "41749b5e-5f1e-48a9-a197-8e632906ed9a",
+    name: "Kayla",
+    fullName: "Kayla Azlia",
+    focus: "Japan Conditioning Academy trained in Mat and Reformer Pilates.",
+    qualifications: ["Mat Pilates trained", "Reformer Pilates trained", "Pilates Hero standardised"],
+  },
+];
